@@ -12,7 +12,7 @@
         android:id="@+id/counterr"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="counter=0"
+        android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.105"
@@ -20,25 +20,17 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.049" />
 
-    <ImageView
-        android:id="@+id/imageViewMessi"
-        android:layout_width="197dp"
-        android:layout_height="144dp"
-        android:layout_marginStart="93dp"
-        android:layout_marginTop="89dp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="parent"
-        app:srcCompat="@drawable/messihappy" />
+
 
     <Button
         android:id="@+id/btnUp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="532dp"
+        android:layout_marginTop="472dp"
         android:layout_marginEnd="164dp"
         android:text="UP"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/counterr" />
 
     <Button
         android:id="@+id/btnLeft"
@@ -76,11 +68,12 @@
         android:layout_height="269dp"
         android:layout_marginTop="128dp"
         android:layout_marginEnd="44dp"
+        android:background="#0B0101"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
         <ImageView
-            android:id="@+id/imageView2"
+            android:id="@+id/imageView"
             android:layout_width="121dp"
             android:layout_height="120dp"
             android:layout_marginTop="128dp"
